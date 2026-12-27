@@ -1,3 +1,7 @@
+<p align="center">
+  <a href="https://urtc.mit.edu/"><img src="assets/urtc-2026.png" alt="MIT IEEE URTC 2026" height="130"></a>
+</p>
+
 <h1 align="center">Belief-Space Perception Routing under Coupled Sensor Faults and Compute Contention</h1>
 
 <p align="center">Sparsh Roy, Vihan Aggarwal and Davin Yin</p>
